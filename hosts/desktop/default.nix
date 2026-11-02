@@ -10,6 +10,7 @@
     ./hardware-configuration.nix
     ../../modules/nixos/keyd.nix
     ../../modules/nixos/fonts.nix
+    ../../modules/nixos/niri.nix
   ];
 
   nixpkgs.hostPlatform = "x86_64-linux";
