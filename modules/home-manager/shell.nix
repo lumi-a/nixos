@@ -45,6 +45,10 @@
             "log"
             "-T"
             "oneline"
+            "--reversed"
+            "-n"
+            "16"
+            "--no-pager"
           ];
         };
         templates.log = "builtin_log_compact_full_description";
