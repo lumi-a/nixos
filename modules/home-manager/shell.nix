@@ -32,7 +32,7 @@
           key = config.programs.git.signing.key;
           behavior = "drop";
         };
-        git.sign-on-push = true;
+        revsets.git-sign-on-push = "~signed() & mine()";
         ui = {
           diff-formatter = [
             "${pkgs.difftastic}/bin/difft"
