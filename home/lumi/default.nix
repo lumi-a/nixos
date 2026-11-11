@@ -21,6 +21,7 @@
     claude-code
     koreader
     librewolf
+    warp-terminal
     pinta
     ungoogled-chromium
     signal-desktop
