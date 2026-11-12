@@ -122,6 +122,14 @@
         };
         gits = "git status --short";
         j = "jj";
+        jn = "jj next -e";
+        jp = "jj prev -e";
+        je = "jj edit";
+        jc = {
+          expansion = "jj commit -m \"%\"";
+          setCursor = true;
+        };
+        jd = "jj describe";
         ruff = "uv run ruff";
         rufle = {
           expansion = "uv run ruff rule \"%\" | glow";
