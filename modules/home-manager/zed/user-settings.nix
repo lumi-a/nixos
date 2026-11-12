@@ -51,7 +51,6 @@
   collaboration_panel = {
     button = false;
   };
-  colorize_brackets = true;
   current_line_highlight = "line";
   debugger = {
     button = false;
