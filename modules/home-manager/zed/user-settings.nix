@@ -6,7 +6,14 @@
 
   format_on_save = "on";
 
-  lsp.rust-analyzer.initialization_options.check.command = "clippy";
+  lsp.rust-analyzer.initialization_options = {
+    cargo.target = "wasm32-unknown-unknown";
+    check.targets = [
+      "wasm32-unknown-unknown"
+      "x86_64-unknown-linux-gnu"
+    ];
+    check.command = "clippy";
+  };
 
   diff_view_style = "unified";
 
