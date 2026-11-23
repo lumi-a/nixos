@@ -1,0 +1,46 @@
+binds {
+    // shows a list of important hotkeys.
+    Mod+Shift+Slash hotkey-overlay-title=null { spawn; }
+    Mod+Shift+minus { show-hotkey-overlay; }
+
+    // Mod+T hotkey-overlay-title="Open a Terminal: alacritty" { spawn "alacritty"; }
+    Mod+T hotkey-overlay-title=null { spawn; }
+    // Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
+    Mod+D hotkey-overlay-title=null { spawn; }
+    Mod+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
+
+    // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
+    // Note: the entire command goes as a single argument. It's passed verbatim to `sh -c`.
+    // For example, this is a standard bind to toggle the screen reader (orca).
+    // Super+Alt+S allow-when-locked=true hotkey-overlay-title=null { spawn-sh "pkill orca || exec orca"; }
+    Mod+Alt+S hotkey-overlay-title=null { spawn; }
+
+    Mod+H                             hotkey-overlay-title=null { spawn; }
+    Mod+J                             hotkey-overlay-title=null { spawn; }
+    Mod+K                             hotkey-overlay-title=null { spawn; }
+    Mod+L                             hotkey-overlay-title=null { spawn; }
+    Mod+Ctrl+H                        hotkey-overlay-title=null { spawn; }
+    Mod+Ctrl+J                        hotkey-overlay-title=null { spawn; }
+    Mod+Ctrl+K                        hotkey-overlay-title=null { spawn; }
+    Mod+Ctrl+L                        hotkey-overlay-title=null { spawn; }
+    Mod+Shift+H                       hotkey-overlay-title=null { spawn; }
+    Mod+Shift+J                       hotkey-overlay-title=null { spawn; }
+    Mod+Shift+K                       hotkey-overlay-title=null { spawn; }
+    Mod+Shift+L                       hotkey-overlay-title=null { spawn; }
+    Mod+Shift+Ctrl+H                  hotkey-overlay-title=null { spawn; }
+    Mod+Shift+Ctrl+J                  hotkey-overlay-title=null { spawn; }
+    Mod+Shift+Ctrl+K                  hotkey-overlay-title=null { spawn; }
+    Mod+Shift+Ctrl+L                  hotkey-overlay-title=null { spawn; }
+    Mod+U                             hotkey-overlay-title=null { spawn; }
+    Mod+I                             hotkey-overlay-title=null { spawn; }
+    Mod+Ctrl+U                        hotkey-overlay-title=null { spawn; }
+    Mod+Ctrl+I                        hotkey-overlay-title=null { spawn; }
+    Mod+Ctrl+Shift+U                  hotkey-overlay-title=null { spawn; }
+    Mod+Ctrl+Shift+I                  hotkey-overlay-title=null { spawn; }
+    Mod+Shift+U                       hotkey-overlay-title=null { spawn; }
+    Mod+Shift+I                       hotkey-overlay-title=null { spawn; }
+    Super+Shift+Alt+H                 hotkey-overlay-title=null { spawn; }
+    Super+Shift+Alt+J                 hotkey-overlay-title=null { spawn; }
+    Super+Shift+Alt+K                 hotkey-overlay-title=null { spawn; }
+    Super+Shift+Alt+L                 hotkey-overlay-title=null { spawn; }
+}
