@@ -37,6 +37,8 @@
     nix = true;
     toml = true;
     typst = true;
+    kdl = true;
+    alabaster-official = true;
   };
   auto_signature_help = true;
   auto_update = false;

@@ -8,10 +8,10 @@
     extensions = [
       "nix"
       "toml"
-      "rust"
-      "ruff"
       "typst"
+      "kdl"
       "alabaster-official"
+      # When editing this list, also edit modules/home-manager/zed/user-settings.nix
     ];
 
     # You can "auto-generate" this from the current config using:
