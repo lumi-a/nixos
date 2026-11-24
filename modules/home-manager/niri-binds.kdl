@@ -3,9 +3,9 @@ binds {
     Mod+Shift+Slash hotkey-overlay-title=null { spawn; }
     Mod+Shift+minus { show-hotkey-overlay; }
 
-    Mod+I hotkey-overlay-title="Terminal" { spawn "ghostty"; }
-    Mod+D hotkey-overlay-title="Launcher" { spawn "walker"; }
-    Mod+L hotkey-overlay-title="Lock the screen" { spawn "swaylock"; }
+    Mod+I     hotkey-overlay-title="Terminal"        { spawn "ghostty"; }
+    Mod+Space hotkey-overlay-title="Launcher"        { spawn "walker"; }
+    Mod+L     hotkey-overlay-title="Lock the screen" { spawn "swaylock"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
     // Note: the entire command goes as a single argument. It's passed verbatim to `sh -c`.
@@ -16,7 +16,6 @@ binds {
     Mod+H                             hotkey-overlay-title=null { spawn; }
     Mod+J                             hotkey-overlay-title=null { spawn; }
     Mod+K                             hotkey-overlay-title=null { spawn; }
-    Mod+L                             hotkey-overlay-title=null { spawn; }
     Mod+Ctrl+H                        hotkey-overlay-title=null { spawn; }
     Mod+Ctrl+J                        hotkey-overlay-title=null { spawn; }
     Mod+Ctrl+K                        hotkey-overlay-title=null { spawn; }
@@ -30,7 +29,6 @@ binds {
     Mod+Shift+Ctrl+K                  hotkey-overlay-title=null { spawn; }
     Mod+Shift+Ctrl+L                  hotkey-overlay-title=null { spawn; }
     Mod+U                             hotkey-overlay-title=null { spawn; }
-    Mod+I                             hotkey-overlay-title=null { spawn; }
     Mod+Ctrl+U                        hotkey-overlay-title=null { spawn; }
     Mod+Ctrl+I                        hotkey-overlay-title=null { spawn; }
     Mod+Ctrl+Shift+U                  hotkey-overlay-title=null { spawn; }

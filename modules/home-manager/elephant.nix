@@ -2,6 +2,12 @@
 let
   providers = [
     "desktopapplications"
+    "files" # "/" prefix in walker
+    "calc" # "=" prefix
+    "symbols" # "." prefix
+    "clipboard" # ":" prefix
+    "runner" # run arbitrary shell commands
+    "providerlist" # switch between the above providers, ";" prefix
   ];
 in
 {
