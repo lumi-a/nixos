@@ -21,4 +21,26 @@
     };
     Install.WantedBy = [ "graphical-session.target" ];
   };
+
+  # Without this, Mod+Space cold-starts a whole new GTK4 process every time
+  # (slow). Keeping walker running in the background and spawning it with
+  # `--gapplication-service` means the keybind just activates the already-
+  # running instance instead.
+  systemd.user.services.walker = {
+    Unit = {
+      Description = "Walker - Application Runner";
+      ConditionEnvironment = "WAYLAND_DISPLAY";
+      After = [
+        "graphical-session.target"
+        "elephant.service"
+      ];
+      Requires = [ "elephant.service" ];
+      PartOf = [ "graphical-session.target" ];
+    };
+    Service = {
+      ExecStart = "${pkgs.walker}/bin/walker --gapplication-service";
+      Restart = "on-failure";
+    };
+    Install.WantedBy = [ "graphical-session.target" ];
+  };
 }

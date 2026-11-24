@@ -7,6 +7,6 @@
 
     enableDefaultConfig = true;
     # Overrides Default Config
-    extraConfig = builtins.readFile ./niri-binds.kdl;
+    extraConfig = builtins.readFile ./niri-binds.kdl + "\n" + builtins.readFile ./niri-input.kdl;
   };
 }
