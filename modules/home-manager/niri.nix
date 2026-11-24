@@ -1,5 +1,7 @@
-{ ... }:
+{ pkgs, ... }:
 {
+  home.packages = [ pkgs.fuzzel ];
+
   wayland.windowManager.niri = {
     enable = true;
     systemd.enable = false;
