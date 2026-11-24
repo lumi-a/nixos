@@ -3,9 +3,9 @@ binds {
     Mod+Shift+Slash hotkey-overlay-title=null { spawn; }
     Mod+Shift+minus { show-hotkey-overlay; }
 
-    Mod+I hotkey-overlay-title="Open a Terminal (ghostty)" { spawn "ghostty"; }
-    Mod+D hotkey-overlay-title="Run an Application: (fuzzel)" { spawn "fuzzel"; }
-    Mod+L hotkey-overlay-title="Lock the Screen: (swaylock)" { spawn "swaylock"; }
+    Mod+I hotkey-overlay-title="Terminal" { spawn "ghostty"; }
+    Mod+D hotkey-overlay-title="Launcher" { spawn "walker"; }
+    Mod+L hotkey-overlay-title="Lock the screen" { spawn "swaylock"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
     // Note: the entire command goes as a single argument. It's passed verbatim to `sh -c`.
