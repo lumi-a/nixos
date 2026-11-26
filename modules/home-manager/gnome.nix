@@ -28,7 +28,7 @@ in
         name = "koreader-fonts";
         paths = with pkgs; [
           fira-go
-          nerd-fonts.fira-code
+          nerd-fonts.iosevka
         ];
       };
     in

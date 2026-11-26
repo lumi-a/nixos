@@ -7,14 +7,14 @@
       noto-fonts-emoji-blob-bin
       noto-fonts-cjk-sans
       fira-go
-      nerd-fonts.fira-code
+      nerd-fonts.iosevka
       nerd-fonts.symbols-only
       libertinus
     ];
     fontconfig.defaultFonts = {
       serif = [ "FiraGO" ];
       sansSerif = [ "FiraGO" ];
-      monospace = [ "FiraCode Nerd Font" ];
+      monospace = [ "Iosevka Nerd Font" ];
     };
   };
 }

@@ -2,7 +2,7 @@
 
 #let font-text = ("FiraGO", "Libertinus Serif")
 #let font-math = ("Libertinus Math", "New Computer Modern Math")
-#let font-monospace = ("FiraCode Nerd Font", "FiraCode", "DejaVu Sans Mono")
+#let font-monospace = ("Iosevka Nerd Font", "Iosevka", "DejaVu Sans Mono")
 
 #let blue = rgb("#47A"); #let Blue = body => {
   set text(blue)

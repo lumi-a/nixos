@@ -48,7 +48,7 @@
     };
   };
   base_keymap = "VSCode";
-  buffer_font_family = "FiraCode Nerd Font";
+  buffer_font_family = "Iosevka Nerd Font";
   buffer_font_size = 20;
   buffer_line_height = "standard";
   calls = {

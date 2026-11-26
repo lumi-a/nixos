@@ -5,7 +5,7 @@
     enableFishIntegration = true;
     installBatSyntax = true; # Not sure what this does, but can it be bad?
     settings = {
-      font-family = "FiraCode Nerd Font";
+      font-family = "Iosevka Nerd Font";
       font-size = 16;
       keybind = [
         "performable:ctrl+v=paste_from_clipboard"
