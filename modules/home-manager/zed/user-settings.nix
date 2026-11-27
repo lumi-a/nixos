@@ -26,7 +26,7 @@
   agent = {
     button = false;
   };
-  agent_buffer_font_size = 18;
+  agent_buffer_font_size = 24;
   agent_servers = {
     claude-acp = {
       type = "registry";
@@ -49,7 +49,7 @@
   };
   base_keymap = "VSCode";
   buffer_font_family = "Iosevka Nerd Font";
-  buffer_font_size = 20;
+  buffer_font_size = 24;
   buffer_line_height = "standard";
   calls = {
     mute_on_join = true;
