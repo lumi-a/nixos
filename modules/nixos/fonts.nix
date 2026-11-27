@@ -8,7 +8,7 @@
       noto-fonts-cjk-sans
       fira-go
       nerd-fonts.iosevka
-      nerd-fonts.iosevka-term-slab
+      nerd-fonts.iosevka-term
       nerd-fonts.symbols-only
       libertinus
     ];

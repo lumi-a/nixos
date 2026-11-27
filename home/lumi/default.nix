@@ -24,7 +24,6 @@
     claude-code
     koreader
     librewolf
-    vesktop
     warp-terminal
     pinta
     ungoogled-chromium
