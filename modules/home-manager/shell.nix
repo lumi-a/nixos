@@ -58,7 +58,7 @@
         template-aliases = {
           "format_short_signature(signature)" = "coalesce(signature.name(), name_placeholder)";
           "format_short_signature_oneline(signature)" = "format_short_signature(signature)";
-          "format_short_change_id(id)" = "id.shortest(4)";
+          "format_short_change_id(id)" = "id.shortest()";
 
           oneline = "oneline(self)";
           "oneline(commit)" = ''
@@ -71,7 +71,7 @@
                   if(commit.conflict(), "conflicted"),
                 ),
                 separate(" ",
-                  format_short_change_id_with_change_offset(commit),
+                  pad_end(3, format_short_change_id_with_change_offset(commit)),
                   if(!commit.mine(), format_short_signature_oneline(commit.author())),
                   commit.bookmarks(),
                   commit.tags(),
