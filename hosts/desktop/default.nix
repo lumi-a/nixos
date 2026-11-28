@@ -11,6 +11,7 @@
     ../../modules/nixos/keyd.nix
     ../../modules/nixos/fonts.nix
     ../../modules/nixos/niri.nix
+    ../../modules/nixos/unfree.nix
   ];
 
   nixpkgs.hostPlatform = "x86_64-linux";
@@ -120,16 +121,11 @@
     allowedUDPPorts = [ config.services.tailscale.port ];
   };
 
-  nixpkgs.config.allowUnfreePredicate =
-    pkg:
-    builtins.elem (lib.getName pkg) [
-      "claude-code"
-      "celeste"
-      "celeste-unwrapped"
-      "nvidia-x11"
-      "nvidia-settings"
-      "nvidia-kernel-modules"
-    ];
+  allowedUnfree = [
+    "nvidia-x11"
+    "nvidia-settings"
+    "nvidia-kernel-modules"
+  ];
 
   services.openssh = {
     enable = true;

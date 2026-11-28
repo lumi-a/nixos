@@ -21,5 +21,19 @@
       enable = true;
       gitCredentialHelper.enable = true;
     };
+
+    mergiraf = {
+      enable = true;
+      enableJujutsuIntegration = true;
+      enableGitIntegration = true;
+    };
+
+    difftastic = {
+      enable = true;
+      git = {
+        enable = true;
+        mode = "both";
+      };
+    };
   };
 }

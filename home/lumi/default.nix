@@ -6,8 +6,9 @@
 }:
 {
   imports = [
-    ../../modules/home-manager/shell.nix
+    ../../modules/home-manager/shell
     ../../modules/home-manager/git.nix
+    ../../modules/home-manager/jj.nix
     ../../modules/home-manager/editor.nix
     ../../modules/home-manager/terminal.nix
     ../../modules/home-manager/gnome.nix

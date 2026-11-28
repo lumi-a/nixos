@@ -11,6 +11,7 @@
     ../../modules/nixos/keyd.nix
     ../../modules/nixos/fonts.nix
     ../../modules/nixos/niri.nix
+    ../../modules/nixos/unfree.nix
   ];
 
   # Power optimization
@@ -132,14 +133,6 @@
     ];
     allowedTCPPorts = [ 53 ];
   };
-
-  nixpkgs.config.allowUnfreePredicate =
-    pkg:
-    builtins.elem (lib.getName pkg) [
-      "claude-code"
-      "celeste"
-      "celeste-unwrapped"
-    ];
 
   services.openssh = {
     enable = true;

@@ -25,8 +25,9 @@
       homeConfigurations.base = home-manager.lib.homeManagerConfiguration {
         inherit pkgs;
         modules = [
-          ./modules/home-manager/shell.nix
+          ./modules/home-manager/shell
           ./modules/home-manager/git.nix
+          ./modules/home-manager/jj.nix
           {
             home.username = "lumi";
             home.homeDirectory = "/home/lumi";

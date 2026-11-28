@@ -6,8 +6,9 @@ hosts/
   desktop/          Desktop system config
 modules/nixos/      system-level modules (fonts, keyboard remapping)
 modules/home-manager/
-  shell.nix         fish + CLI tools (ripgrep, fd, bat, starship, zoxide…)
-  git.nix           git + gh
+  shell/            fish (+ functions/*.fish), starship, CLI tools (ripgrep, fd, bat, zoxide…)
+  git.nix           git + gh, mergiraf, difftastic
+  jj.nix            jujutsu
   editor.nix        zed
   terminal.nix      ghostty
   gnome.nix         GNOME extensions, dconf keybindings, syncthing, XDG dirs
