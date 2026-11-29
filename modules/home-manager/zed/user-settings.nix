@@ -17,6 +17,9 @@
 
   diff_view_style = "unified";
 
+  default_open_behavior = "new_window";
+  cli_default_open_behavior = "new_window";
+
   ssh_connections = [
     {
       host = "desktop";
