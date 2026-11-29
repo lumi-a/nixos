@@ -19,7 +19,7 @@
         # ================================================================
         main = {
           rightmouse = "oneshot(special-layer)";
-          leftmouse = "backspace";
+          # leftmouse = "";
           # middlemouse = ;
 
           # --- Thumb modifier remaps ---
@@ -31,7 +31,8 @@
           tab = "enter";
           capslock = "tab";
 
-          "`" = "backspace";
+          n = "backspace";
+          b = "backspace";
 
           # Copilot key, see
           # https://github.com/rvaiya/keyd/issues/825#issuecomment-3979364570
@@ -135,7 +136,8 @@
           rightshift = "7";
         };
         special-layer = {
-          leftmouse = "delete";
+          n = "delete";
+          b = "delete";
           k = "left";
           o = "up";
           l = "down";
