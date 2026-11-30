@@ -7,7 +7,7 @@
     mutableUserTasks = false;
     extensions = [
       "nix"
-      "toml"
+      "tombi"
       "typst"
       "kdl"
       "alabaster-official"

@@ -36,11 +36,10 @@ in
 
   # Window switch hotkeys. See keyd as well.
   xdg.configFile."run-or-raise/shortcuts.conf".text = ''
-    <Super>e,librewolf,librewolf
+    <Super>a,librewolf,librewolf
     <Super>t,signal-desktop,signal
-    <Super>i,ghostty,ghostty
-    <Super>y,zeditor,zed
-    <Super>k,Minecraft,prismlauncher
+    <Super>e,ghostty,ghostty
+    <Super>o,zeditor,zed
   '';
 
   xdg.portal = {
