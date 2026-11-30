@@ -20,6 +20,7 @@
     micro
     git-absorb
     yazi
+    charm-freeze
   ];
 
   programs = {
