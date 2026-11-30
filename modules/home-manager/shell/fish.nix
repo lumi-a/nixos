@@ -31,10 +31,7 @@
       jn = "jj next -e";
       jp = "jj prev -e";
       je = "jj edit";
-      jc = {
-        expansion = "jj commit -m \"%\"";
-        setCursor = true;
-      };
+      jc = "jj commit";
       jd = "jj describe";
       ruff = "uv run ruff";
       rufle = {
