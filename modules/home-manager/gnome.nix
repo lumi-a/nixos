@@ -72,14 +72,8 @@ in
   };
 
   dconf.settings = {
-    # By default, gnome switches between _apps_ instead of _windows_ using alt+tab.
-    # As such, if you have two librewolf windows open, you cannot switch between them using alt-tab.
     "org/gnome/desktop/wm/keybindings" = {
-      switch-windows = [ "<Alt>Tab" ];
-      switch-windows-backward = [ "<Alt><Shift>Tab" ];
-      switch-applications = [ "<Super>Tab" ];
-      switch-applications-backward = [ "<Super><Shift>Tab" ];
-      close = [ "<Control>q" ];
+      close = [ "<Meta>q" ];
     };
 
     "org/gnome/desktop/interface" = {
@@ -101,7 +95,7 @@ in
     };
 
     "org/gnome/desktop/session".idle-delay = lib.hm.gvariant.mkUint32 0;
-    "org/gnome/settings-daemon/plugins/media-keys".rotate-video-lock-static = [];
+    "org/gnome/settings-daemon/plugins/media-keys".rotate-video-lock-static = [ ];
     "org/gnome/settings-daemon/plugins/power" = {
       idle-dim = false;
       sleep-inactive-ac-type = "nothing";
