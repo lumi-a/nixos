@@ -101,6 +101,7 @@ in
     };
 
     "org/gnome/desktop/session".idle-delay = lib.hm.gvariant.mkUint32 0;
+    "org/gnome/settings-daemon/plugins/media-keys".rotate-video-lock-static = [];
     "org/gnome/settings-daemon/plugins/power" = {
       idle-dim = false;
       sleep-inactive-ac-type = "nothing";

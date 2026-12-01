@@ -19,13 +19,13 @@
         # ================================================================
         main = {
           rightmouse = "oneshot(special-layer)";
-          # leftmouse = "";
+          leftmouse = "layer(metalayer)";
           # middlemouse = ;
 
           # --- Thumb modifier remaps ---
+          # leftcontrol = "layer(metalayer)";
           leftalt = "overload(control, noop)";
           leftmeta = "overload(alt, noop)";
-          leftcontrol = "layer(metalayer)";
           rightalt = "oneshot(symbols-layer)";
 
           tab = "enter";
