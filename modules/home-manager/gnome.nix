@@ -38,8 +38,8 @@ in
   xdg.configFile."run-or-raise/shortcuts.conf".text = ''
     <Super>a,librewolf,librewolf
     <Super>t,signal-desktop,signal
-    <Super>e,ghostty,ghostty
-    <Super>o,zeditor,zed
+    <Super>i,warp-terminal,warp-terminal
+    <Super>y,zeditor,zed
   '';
 
   xdg.portal = {

@@ -3,7 +3,7 @@ binds {
     Mod+Shift+Slash hotkey-overlay-title=null { spawn; }
     Mod+Shift+minus { show-hotkey-overlay; }
 
-    Mod+I     hotkey-overlay-title="Terminal"        { spawn "ghostty"; }
+    Mod+I     hotkey-overlay-title="Terminal"        { spawn "warp-terminal"; }
     Mod+Space hotkey-overlay-title="Launcher"        { spawn "walker"; }
     Mod+L     hotkey-overlay-title="Lock the screen" { spawn "swaylock"; }
 

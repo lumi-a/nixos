@@ -10,7 +10,7 @@ modules/home-manager/
   git.nix           git + gh, mergiraf, difftastic
   jj.nix            jujutsu
   editor.nix        zed
-  terminal.nix      ghostty
+  terminal.nix      warp-terminal
   gnome.nix         GNOME extensions, dconf keybindings, syncthing, XDG dirs
 home/lumi/          identity (username, stateVersion) + desktop app packages
 ```
