@@ -1,10 +1,6 @@
-// Matches GNOME's org.gnome.desktop.peripherals.keyboard settings (see
-// modules/home-manager/gnome.nix): delay=192ms, repeat-interval=32ms.
-// Niri's repeat-rate is repeats-per-second, not an interval in ms, so
-// 32ms -> ~1000/32 =~ 31.
 input {
     keyboard {
         repeat-delay 192
-        repeat-rate 31
+        repeat-rate 32 // Repeats per second, not delay
     }
 }

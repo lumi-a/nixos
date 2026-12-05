@@ -1,5 +1,7 @@
 { ... }:
 {
+  imports = [ ./niri-run-or-raise.nix ];
+
   wayland.windowManager.niri = {
     enable = true;
     systemd.enable = false;
