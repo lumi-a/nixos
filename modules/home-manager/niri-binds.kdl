@@ -3,12 +3,12 @@ binds {
     Mod+Shift+Slash hotkey-overlay-title=null { spawn; }
     Mod+Shift+minus { show-hotkey-overlay; }
 
-    Mod+E hotkey-overlay-title="Terminal"    { spawn "niri-run-or-raise" "warp" "warp-terminal"; }
-    Mod+A hotkey-overlay-title="Browser"     { spawn "niri-run-or-raise" "librewolf" "librewolf"; }
-    Mod+O hotkey-overlay-title="Editor"      { spawn "niri-run-or-raise" "zed" "zeditor"; }
-    Mod+T hotkey-overlay-title="Signal"      { spawn "niri-run-or-raise" "signal" "signal-desktop"; }
-    Mod   hotkey-overlay-title="Launcher"    { spawn "walker"; }
-    Mod+L hotkey-overlay-title="Lock screen" { spawn "swaylock"; }
+    Mod+E hotkey-overlay-title="Terminal"     { spawn "niri-run-or-raise" "warp" "warp-terminal"; }
+    Mod+A hotkey-overlay-title="Browser"      { spawn "niri-run-or-raise" "librewolf" "librewolf"; }
+    Mod+O hotkey-overlay-title="Editor"       { spawn "niri-run-or-raise" "zed" "zeditor"; }
+    Mod+T hotkey-overlay-title="Signal"       { spawn "niri-run-or-raise" "signal" "signal-desktop"; }
+    Mod+Space hotkey-overlay-title="Launcher" { spawn "walker"; }
+    Mod+L hotkey-overlay-title="Lock screen"  { spawn "swaylock"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
     // Note: the entire command goes as a single argument. It's passed verbatim to `sh -c`.

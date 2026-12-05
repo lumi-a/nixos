@@ -2,6 +2,8 @@
 {
   imports = [ ./niri-run-or-raise.nix ];
 
+  programs.swaylock.enable = true;
+
   wayland.windowManager.niri = {
     enable = true;
     systemd.enable = false;
