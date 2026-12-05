@@ -29,6 +29,7 @@
       gits = "git status --short";
       j = "jj";
       jn = "jj next -e";
+      jN = "jj new";
       jp = "jj prev -e";
       je = "jj edit";
       jc = "jj commit";
