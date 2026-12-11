@@ -1,6 +1,9 @@
 { ... }:
 {
-  imports = [ ./niri-run-or-raise.nix ];
+  imports = [
+    ./niri-run-or-raise.nix
+    ./noctalia.nix
+  ];
 
   programs.swaylock.enable = true;
 
@@ -11,6 +14,12 @@
 
     enableDefaultConfig = true;
     # Overrides Default Config
-    extraConfig = builtins.readFile ./niri-binds.kdl + "\n" + builtins.readFile ./niri-input.kdl;
+    extraConfig = builtins.concatStringsSep "\n" (
+      map builtins.readFile [
+        ./niri-binds.kdl
+        ./niri-input.kdl
+        ./niri-noctalia.kdl
+      ]
+    );
   };
 }
