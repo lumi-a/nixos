@@ -38,7 +38,7 @@
   };
   auto_install_extensions = {
     nix = true;
-    tombi = true;
+    toml = true;
     typst = true;
     kdl = true;
     alabaster-official = true;
