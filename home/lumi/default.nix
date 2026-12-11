@@ -12,6 +12,7 @@
     ../../modules/home-manager/editor.nix
     ../../modules/home-manager/terminal.nix
     ../../modules/home-manager/gnome.nix
+    ../../modules/home-manager/cursor.nix
     ../../modules/home-manager/niri.nix
     ../../modules/home-manager/elephant.nix
     ../../modules/home-manager/walker.nix
