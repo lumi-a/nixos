@@ -1,7 +1,9 @@
+hotkey-overlay {
+    skip-at-startup
+}
+
 binds {
-    // shows a list of important hotkeys.
     Mod+Shift+Slash hotkey-overlay-title=null { spawn; }
-    Mod+Shift+minus { show-hotkey-overlay; }
 
     Mod+E hotkey-overlay-title="Terminal"       { spawn "niri-run-or-raise" "warp" "warp-terminal"; }
     Mod+A hotkey-overlay-title="Browser"        { spawn "niri-run-or-raise" "librewolf" "librewolf"; }
