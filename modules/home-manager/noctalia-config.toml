@@ -154,11 +154,11 @@ screen_time_enabled = true
     show_cursor = true
 
 [theme]
-builtin = "Noctalia"
+builtin = "Catppuccin"
 community_palette = "Noctalia Classic"
 mode = "dark"
 pure_black_dark = true
-source = "community"
+source = "builtin"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
@@ -195,6 +195,18 @@ wallpaper_scheme = "m3-content"
     ]
 
 [wallpaper]
+directory_dark = "/etc/nixos/modules/home-manager/wallpapers-dark"
+directory_light = "/etc/nixos/modules/home-manager/wallpapers-light"
+transition = []
+
+    [wallpaper.default]
+    path = "/etc/nixos/modules/home-manager/wallpapers-dark/nix.png"
+
+    [wallpaper.last]
+    path = "/etc/nixos/modules/home-manager/wallpapers-dark/nix.png"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/etc/nixos/modules/home-manager/wallpapers-dark/nix.png"
 
 [widget.battery]
 display_mode = "graphic"
