@@ -1,0 +1,5 @@
+// NixOS points apps to IBus because GNOME is installed, but it doesn't run in niri
+environment {
+    QT_IM_MODULE null
+    XMODIFIERS null
+}
