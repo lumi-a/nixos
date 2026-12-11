@@ -124,6 +124,9 @@ password_style = "random"
 polkit_agent = true
 screen_time_enabled = true
 
+    [shell.animation]
+    speed = 3.0
+
     [shell.launcher]
     app_grid = true
     categories = false
