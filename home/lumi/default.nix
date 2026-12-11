@@ -14,6 +14,7 @@
     ../../modules/home-manager/gnome.nix
     ../../modules/home-manager/cursor.nix
     ../../modules/home-manager/niri.nix
+    ../../modules/home-manager/signal.nix
     ../../modules/home-manager/elephant.nix
     ../../modules/home-manager/walker.nix
   ];
@@ -28,7 +29,6 @@
     librewolf
     pinta
     ungoogled-chromium
-    signal-desktop
     prismlauncher
     wl-clipboard
     (celestegame.override {
