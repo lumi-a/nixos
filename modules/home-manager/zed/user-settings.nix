@@ -19,6 +19,7 @@
 
   default_open_behavior = "new_window";
   cli_default_open_behavior = "new_window";
+  restore_on_startup = "launchpad";
 
   ssh_connections = [
     {
