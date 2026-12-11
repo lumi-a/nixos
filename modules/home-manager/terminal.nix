@@ -1,8 +1,39 @@
 { pkgs, ... }:
+let
+  warp = pkgs.warp-terminal.override { waylandSupport = true; };
+
+  # Warp can't update itself in the nix store, and nags about that in a banner.
+  # Reading this file instead of asking Warp's servers for the latest version
+  # makes it believe that it is always up to date.
+  channelVersions = pkgs.writeText "warp-channel-versions.json" (
+    builtins.toJSON (
+      pkgs.lib.genAttrs [ "dev" "preview" "stable" ] (_: {
+        version = "v${warp.version}";
+      })
+    )
+  );
+in
 {
   programs.warp-terminal = {
     enable = true;
-    package = pkgs.warp-terminal.override { waylandSupport = true; };
+    package = warp.overrideAttrs (old: {
+      postInstall = (old.postInstall or "") + ''
+        wrapProgram $out/bin/warp-terminal \
+          --set WARP_CHANNEL_VERSIONS_PATH ${channelVersions}
+      '';
+    });
+    # Browser-like shortcuts. Warp already has ctrl-tab, ctrl-shift-tab,
+    # ctrl-pageup/pagedown, ctrl-1 to ctrl-9, ctrl-= and ctrl-- by default.
+    keybindings = {
+      "workspace:new_tab" = "ctrl-t";
+      "workspace:close_active_tab" = "ctrl-w";
+      "app:reopen_closed_session" = "ctrl-shift-T";
+      "workspace:reset_zoom" = "ctrl-0";
+      # These defaults would otherwise shadow ctrl-w and ctrl-t in the prompt.
+      # ctrl-backspace still deletes a word.
+      "editor_view:cut_word_left" = "none";
+      "workspace:trigger_external_ctrl_t_file_search" = "none";
+    };
     settings = {
       "agents" = {
         "execution_profiles" = {
@@ -73,7 +104,7 @@
         "text" = {
           "ai_font_name" = "IosevkaTerm Nerd Font Mono";
           "font_name" = "IosevkaTerm Nerd Font Mono";
-          "font_size" = 18.0;
+          "font_size" = 22.0;
           "ligature_rendering_enabled" = true;
           "match_ai_font" = true;
           "notebook_font_size" = 14.0;
