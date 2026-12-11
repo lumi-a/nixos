@@ -7,6 +7,7 @@
 
   home.packages = with pkgs; [
     tldr
+    dconf
     ripgrep
     fd
     dust
