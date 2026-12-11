@@ -16,6 +16,7 @@
     # Overrides Default Config
     extraConfig = builtins.concatStringsSep "\n" (
       map builtins.readFile [
+        ./niri-appearance.kdl
         ./niri-binds.kdl
         ./niri-input.kdl
         ./niri-noctalia.kdl
