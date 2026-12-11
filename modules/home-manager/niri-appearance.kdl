@@ -1,1 +1,8 @@
 prefer-no-csd // Ask apps not to draw their own title bars and close buttons
+
+animations {
+    // Replace the spring with `off` to disable.
+    horizontal-view-movement {
+        spring damping-ratio=1.0 stiffness=5000 epsilon=0.0001 // Default stiffness: 800
+    }
+}
