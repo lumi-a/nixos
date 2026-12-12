@@ -6,3 +6,25 @@ animations {
         spring damping-ratio=1.0 stiffness=5000 epsilon=0.0001 // Default stiffness: 800
     }
 }
+
+layout {
+    gaps 0
+    struts {
+        left 64
+        right 64
+        top 0
+        bottom 0
+    }
+    preset-column-widths {
+        proportion 0.33333
+        proportion 0.5
+        proportion 0.66667
+    }
+    focus-ring {
+        off
+    }
+    border {
+        on
+        width 4
+    }
+}

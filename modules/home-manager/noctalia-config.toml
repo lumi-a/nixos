@@ -156,8 +156,9 @@ screen_time_enabled = true
 [theme]
 builtin = "Catppuccin"
 community_palette = "Noctalia Classic"
-mode = "dark"
+mode = "auto"
 pure_black_dark = true
+shell_mode = "dark"
 source = "builtin"
 wallpaper_scheme = "m3-content"
 
@@ -212,6 +213,9 @@ transition = []
 display_mode = "graphic"
 label_content = "time"
 
+[widget.bluetooth]
+hide_when_no_connected_device = true
+
 [widget.brightness]
 show_label = false
 
@@ -229,6 +233,9 @@ min_length = 0
 
 [widget.network]
 show_label = false
+
+[widget.notifications]
+hide_when_no_unread = true
 
 [widget.privacy]
 hide_inactive = true
