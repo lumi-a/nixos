@@ -143,6 +143,8 @@
           l = "down";
           ";" = "right";
           "'" = "end";
+          i = "pageup";
+          p = "pagedown";
           j = "home";
           g = "["; # ü
           e = ";"; # ö
