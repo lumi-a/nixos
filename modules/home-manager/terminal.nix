@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ config, pkgs, ... }:
 let
   warp = pkgs.warp-terminal.override { waylandSupport = true; };
 
@@ -42,7 +42,8 @@ in
             "ask_user_question" = "always_ask";
             "autosync_plans_to_warp_drive" = true;
             "command_allowlist" = [
-            ];
+            ]
+    ;
             "command_denylist" = [
               "bash(\\s.*)?"
               "fish(\\s.*)?"
@@ -62,15 +63,19 @@ in
               "rsync(\\s.*)?"
               "telnet(\\s.*)?"
               "rm(\\s.*)?"
-            ];
+            ]
+    ;
             "computer_use" = "never";
             "directory_allowlist" = [
-            ];
+            ]
+    ;
             "execute_commands" = "agent_decides";
             "mcp_allowlist" = [
-            ];
+            ]
+    ;
             "mcp_denylist" = [
-            ];
+            ]
+    ;
             "mcp_permissions" = "agent_decides";
             "name" = "Default";
             "read_files" = "always_allow";
@@ -87,7 +92,7 @@ in
           "is_any_ai_enabled" = false;
           "other" = {
             "show_agent_notifications" = true;
-            "show_conversation_history" = true;
+            "show_conversation_history" = false;
           };
         };
       };
@@ -97,6 +102,11 @@ in
         };
         "spacing" = "compact";
         "tabs" = {
+          "directory_tab_colors" = {
+            "${config.home.homeDirectory}/shears" = { "color" = "green"; };
+            "/etc/nixos" = { "color" = "red"; };
+            "${config.home.homeDirectory}/.local/share/PrismLauncher" = { "color" = "blue"; };
+          };
           "show_indicators_button" = true;
           "tab_close_button_position" = "right";
           "workspace_decoration_visibility" = "hide_fullscreen";
@@ -104,7 +114,7 @@ in
         "text" = {
           "ai_font_name" = "IosevkaTerm Nerd Font Mono";
           "font_name" = "IosevkaTerm Nerd Font Mono";
-          "font_size" = 22.0;
+          "font_size" = 18.0;
           "ligature_rendering_enabled" = true;
           "match_ai_font" = true;
           "notebook_font_size" = 14.0;
@@ -114,11 +124,12 @@ in
           "theme" = "adeberry";
         };
         "vertical_tabs" = {
-          "enabled" = true;
+          "enabled" = false;
         };
         "window" = {
           "open_windows_at_custom_size" = false;
           "override_opacity" = 100;
+          "zoom_level" = 125;
         };
       };
       "code" = {
@@ -159,7 +170,7 @@ in
         };
       };
       "warp_drive" = {
-        "enabled" = true;
+        "enabled" = false;
       };
     };
   };
