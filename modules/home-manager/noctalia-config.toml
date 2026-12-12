@@ -219,10 +219,13 @@ show_label = false
     right = "nightlight-toggle"
 
 [widget.media]
-hide_album_art = true
+album_art_only = true
+custom_label = ""
+hide_album_art = false
 hide_artist = true
 hide_when_no_media = true
-max_length = 384
+max_length = 40
+min_length = 0
 
 [widget.network]
 show_label = false
