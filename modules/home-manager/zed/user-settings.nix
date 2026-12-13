@@ -163,8 +163,14 @@
   theme = "Alabaster Dark";
   theme_overrides = {
     "Alabaster Dark" = {
+      "editor.background" = "#000";
+      "editor.gutter.background" = "#000";
+      "terminal.background" = "#000";
       syntax = {
-        comment.color = "#FFBBDDFF";
+        comment.color = "#8ef9ff"; # oklch(0.9204 0.1 200)
+        "string".color = "#ffa700";
+        "text.literal".color = "#ffa700";
+        "string.escape".color = "#ffa700";
         keyword.font_weight = 800;
       };
     };
