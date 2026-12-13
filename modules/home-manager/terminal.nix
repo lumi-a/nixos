@@ -42,8 +42,7 @@ in
             ask_user_question = "always_ask";
             autosync_plans_to_warp_drive = true;
             command_allowlist = [
-            ]
-    ;
+            ];
             command_denylist = [
               "bash(\\s.*)?"
               "fish(\\s.*)?"
@@ -63,19 +62,15 @@ in
               "rsync(\\s.*)?"
               "telnet(\\s.*)?"
               "rm(\\s.*)?"
-            ]
-    ;
+            ];
             computer_use = "never";
             directory_allowlist = [
-            ]
-    ;
+            ];
             execute_commands = "agent_decides";
             mcp_allowlist = [
-            ]
-    ;
+            ];
             mcp_denylist = [
-            ]
-    ;
+            ];
             mcp_permissions = "agent_decides";
             name = "Default";
             read_files = "always_allow";
@@ -103,9 +98,15 @@ in
         spacing = "compact";
         tabs = {
           directory_tab_colors = {
-            "${config.home.homeDirectory}/shears" = { color = "green"; };
-            "/etc/nixos" = { color = "red"; };
-            "${config.home.homeDirectory}/.local/share/PrismLauncher" = { color = "blue"; };
+            "${config.home.homeDirectory}/shears" = {
+              color = "green";
+            };
+            "/etc/nixos" = {
+              color = "red";
+            };
+            "${config.home.homeDirectory}/.local/share/PrismLauncher" = {
+              color = "blue";
+            };
           };
           show_indicators_button = true;
           tab_close_button_position = "right";
@@ -164,6 +165,7 @@ in
         telemetry_enabled = false;
       };
       terminal = {
+        osc52_clipboard_access = "write_only";
         input = {
           honor_ps1 = false;
           input_box_type_setting = "universal";
