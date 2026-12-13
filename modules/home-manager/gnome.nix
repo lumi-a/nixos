@@ -78,7 +78,6 @@ in
 
     "org/gnome/desktop/interface" = {
       accent-color = "pink";
-      color-scheme = "default";
       enable-animations = true;
       enable-hot-corners = false;
       text-scaling-factor = 1.25;

@@ -50,11 +50,9 @@
 
       layer_rule = [
         {
-          blur = true;
           blur_popups = true;
           match = {
-            namespace =
-              "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$";
+            namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$";
           };
         }
         {
