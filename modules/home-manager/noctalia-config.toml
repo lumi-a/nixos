@@ -7,13 +7,14 @@ capsule_border_width = 1.5
 capsule_padding = 4.0
 center = [ "clock", "privacy" ]
 compositor_blur = false
-end = [ "notifications", "clipboard", "network", "bluetooth", "volume", "brightness", "battery", "session" ]
+end = [ "notifications", "volume", "bluetooth", "network", "battery" ]
 font_weight = 400
 margin_ends = "0%"
 padding = 16
 radius = 0
-scale = 1.2000000104308128
+scale = 1.4000000134110451
 start = [ "workspaces", "temp", "media" ]
+thickness = 32
 widget_spacing = 11
 
 [brightness]
@@ -45,21 +46,50 @@ transition = []
 [lockscreen_widgets]
 enabled = true
 schema_version = 2
-widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000001" ]
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000001", "lockscreen-login-box@WL-1" ]
 
     [lockscreen_widgets.grid]
     cell_size = 32
     major_interval = 4
     visible = true
 
+    [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
+    box_height = 196.0
+    box_width = 720.0
+    cx = 768.0
+    cy = 743.011962890625
+    output = "WL-1"
+    placement_height = 926.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
     [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
     box_height = 196.0
     box_width = 768.0
-    cx = 768.0
-    cy = 738.0
+    cx = 834.5
+    cy = 801.8062744140625
     output = "eDP-1"
-    placement_height = 960.0
-    placement_width = 1536.0
+    placement_height = 1043.0
+    placement_width = 1669.0
     rotation = 0.0
     type = "login_box"
 
@@ -84,11 +114,11 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-00000000000000
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
     box_height = 96.0
     box_width = 192.0
-    cx = 768.0
-    cy = 224.0
+    cx = 834.5
+    cy = 243.36666870117188
     output = "eDP-1"
-    placement_height = 960.0
-    placement_width = 1536.0
+    placement_height = 1043.0
+    placement_width = 1669.0
     rotation = 0.0
     type = "clock"
 
@@ -136,7 +166,8 @@ screen_time_enabled = true
     layout = "simple"
 
         [shell.launcher.providers.emoji]
-        global = true
+        global = false
+        prefix = "e"
 
         [shell.launcher.providers.panels]
         global = true
@@ -213,6 +244,9 @@ transition = []
 display_mode = "graphic"
 label_content = "time"
 
+    [widget.battery.actions]
+    right = "nightlight-toggle"
+
 [widget.bluetooth]
 hide_when_no_connected_device = true
 
@@ -221,6 +255,9 @@ show_label = false
 
     [widget.brightness.actions]
     right = "nightlight-toggle"
+
+[widget.clock]
+font_family = "FiraGO Medium"
 
 [widget.media]
 album_art_only = true
@@ -244,6 +281,7 @@ hide_inactive = true
 colorize_icons = true
 
 [widget.temp]
+label_show_units = false
 show_glyph = false
 visualization = "none"
 

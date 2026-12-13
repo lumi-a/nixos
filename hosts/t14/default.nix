@@ -10,7 +10,8 @@
     ./hardware-configuration.nix
     ../../modules/nixos/keyd.nix
     ../../modules/nixos/fonts.nix
-    ../../modules/nixos/niri.nix
+    ../../modules/nixos/noctalia.nix
+    ../../modules/nixos/umbriel.nix
     ../../modules/nixos/unfree.nix
   ];
 

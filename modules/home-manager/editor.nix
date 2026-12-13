@@ -9,7 +9,6 @@
       "nix"
       "toml"
       "typst"
-      "kdl"
       "alabaster-official"
       # When editing this list, also edit modules/home-manager/zed/user-settings.nix
     ];

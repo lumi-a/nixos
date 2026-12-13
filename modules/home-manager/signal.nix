@@ -2,7 +2,7 @@
 {
   home.packages = [
     # Signal's database key is in the GNOME keyring, but Electron only looks
-    # there by itself if it recognizes the desktop, which it doesn't for niri.
+    # there by itself if it recognizes the desktop, which it doesn't for umbriel.
     (pkgs.symlinkJoin {
       name = "signal-desktop";
       paths = [ pkgs.signal-desktop ];

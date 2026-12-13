@@ -1,6 +1,0 @@
-input {
-    keyboard {
-        repeat-delay 192
-        repeat-rate 32 // Repeats per second, not delay
-    }
-}

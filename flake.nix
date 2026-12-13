@@ -7,6 +7,10 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    umbriel = {
+      url = "github:noctalia-dev/umbriel";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -14,6 +18,7 @@
       self,
       nixpkgs,
       home-manager,
+      umbriel,
     }@inputs:
     let
       system = "x86_64-linux";
@@ -58,10 +63,12 @@
           ./hosts/t14/default.nix
           home-manager.nixosModules.home-manager
           {
-            home-manager.useGlobalPkgs = true;
-            home-manager.useUserPackages = true;
-            home-manager.users.lumi = import ./home/lumi/default.nix;
-            home-manager.extraSpecialArgs = inputs;
+            home-manager = {
+              useGlobalPkgs = true;
+              useUserPackages = true;
+              users.lumi = import ./home/lumi/default.nix;
+              extraSpecialArgs = { inherit inputs; };
+            };
           }
         ];
       };
@@ -74,10 +81,12 @@
           ./hosts/desktop/default.nix
           home-manager.nixosModules.home-manager
           {
-            home-manager.useGlobalPkgs = true;
-            home-manager.useUserPackages = true;
-            home-manager.users.lumi = import ./home/lumi/default.nix;
-            home-manager.extraSpecialArgs = inputs;
+            home-manager = {
+              useGlobalPkgs = true;
+              useUserPackages = true;
+              users.lumi = import ./home/lumi/default.nix;
+              extraSpecialArgs = { inherit inputs; };
+            };
           }
         ];
       };

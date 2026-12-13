@@ -18,10 +18,8 @@ in
     cursor-size = size;
   };
 
-  wayland.windowManager.niri.extraConfig = ''
-    cursor {
-        xcursor-theme "${name}"
-        xcursor-size ${toString size}
-    }
-  '';
+  programs.umbriel.settings.input.cursor = {
+    theme = name;
+    inherit size;
+  };
 }
