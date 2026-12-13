@@ -18,7 +18,7 @@
       fsType = "ext4";
     };
 
-  boot.initrd.luks.devices."luks-78470f78-893e-4fc2-816c-6d0ec22eeee4".device = "/dev/disk/by-uuid/78470f78-893e-4fc2-816c-6d0ec22eeee4";
+  boot.initrd.luks.devices.luks-78470f78-893e-4fc2-816c-6d0ec22eeee4.device = "/dev/disk/by-uuid/78470f78-893e-4fc2-816c-6d0ec22eeee4";
 
   fileSystems."/boot" =
     { device = "/dev/disk/by-uuid/C9F4-7306";

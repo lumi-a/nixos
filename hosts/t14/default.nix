@@ -127,7 +127,7 @@
     allowedUDPPorts = [ config.services.tailscale.port ];
   };
   # Allow traffic for hotspot (sharing ethernet via WLAN)
-  networking.firewall.interfaces."wlp194s0" = {
+  networking.firewall.interfaces.wlp194s0 = {
     allowedUDPPorts = [
       53
       67
