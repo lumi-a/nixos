@@ -195,6 +195,7 @@
         };
 
         Mod = "spawn noctalia msg panel-toggle launcher";
+        "Mod+shift+question" = "cheatsheet-toggle"; # shift is always on when you hit `?`
         "Mod+Ctrl+WheelDown" = "zoom-out";
         "Mod+Ctrl+WheelUp" = "zoom-in";
         "Mod+Escape" = "session-quit";

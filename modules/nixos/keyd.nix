@@ -19,7 +19,7 @@
         # ================================================================
         main = {
           rightmouse = "oneshot(special-layer)";
-          leftmouse = "layer(metalayer)";
+          leftmouse = "leftmeta";
           # middlemouse = ;
 
           # --- Thumb modifier remaps ---
@@ -77,12 +77,6 @@
           dot = "m";
           slash = "b";
           rightshift = "x";
-        };
-
-        # Hack, `git show c814e39`
-        "metalayer:M" = {
-          "102nd" = "C-c"; # Copy
-          z = "C-v"; # Paste
         };
 
         shift = {
