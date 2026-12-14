@@ -69,14 +69,29 @@
           0.5
           0.667
         ];
-        scrolling = {
-          default_extent_fraction = 0.5;
+        scrolling.default_extent_fraction = 1.0;
+        gap = 0;
+        struts = {
+          left = 0;
+          right = 0;
+          top = 0;
+          bottom = 0;
         };
       };
 
       window_rule = [
         {
+          corner_radius = 8;
+          border_width = 0;
           blur = true;
+        }
+        {
+          match.is_focused = false;
+          opacity = 0.875;
+        }
+        {
+          match.is_focused = true;
+          opacity = 1.0;
         }
         # This is a strange way of doing:
         # - Open a zed project maximized
@@ -199,7 +214,7 @@
         "Mod+Minus" = "window-modify-primary-extent -0.02";
 
         "Mod+M" = {
-          action = "window-toggle-maximize-to-edges";
+          action = "window-toggle-maximize";
           repeat = false;
         };
         "Mod+shift+M" = {
