@@ -167,14 +167,6 @@
           action = "spawn noctalia msg screenshot-region --annotate";
           repeat = false;
         };
-        "Ctrl+Print" = {
-          action = "spawn noctalia msg screenshot-fullscreen";
-          repeat = false;
-        };
-        "Alt+Print" = {
-          action = "spawn noctalia msg screenshot-window";
-          repeat = false;
-        };
 
         "Mod+Ctrl+Plus" = "window-modify-secondary-extent +0.02";
         "Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.02";

@@ -185,9 +185,12 @@ screen_time_enabled = true
 
     [shell.screenshot]
     directory = "~/Screenshots"
-    region_border_width = 0.5
+    region_border_width = 1.0
     region_dim_opacity = 0.39999999105930328
-    show_cursor = true
+    remember_last_region = true
+    save_to_file = false
+    show_cursor = false
+    show_region_dimensions = false
 
 [theme]
 builtin = "Catppuccin"
