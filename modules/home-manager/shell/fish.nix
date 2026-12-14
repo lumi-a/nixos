@@ -8,7 +8,7 @@
     '';
     plugins = [ ];
     shellAbbrs = {
-      rebuild = "sudo nixos-rebuild switch";
+      rebuild = "sudo nixos-rebuild switch --offline";
       nxr = {
         setCursor = true;
         expansion = "nix run nixpkgs#%";

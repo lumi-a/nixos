@@ -78,6 +78,31 @@
         {
           blur = true;
         }
+        # This is a strange way of doing:
+        # - Open a zed project maximized
+        # - Open small zed editors (e.g. jj describe) as floatings
+        {
+          match.app_id = "^dev\\.zed\\.Zed$";
+          default_floating = true;
+          default_floating_size = {
+            width = 0.5;
+            height = 0.5;
+          };
+          blur = false;
+          opacity = 0.667;
+          default_position = {
+            x = 0;
+            y = 0;
+            anchor = "top_right";
+          };
+        }
+        {
+          match.app_id = "^dev\\.zed\\.Zed$";
+          match.title = "^(.+) — (?!\\1$)";
+          default_floating = false;
+          opacity = 1;
+          default_maximize_to_edges = true;
+        }
         {
           default_floating = true;
           default_floating_size_px = {
@@ -85,7 +110,7 @@
             width = 800;
           };
           match = {
-            app_id = "^dev.noctalia.UmbrielSharePicker$";
+            app_id = "^dev\\.noctalia\\.UmbrielSharePicker$";
           };
         }
         {
@@ -95,7 +120,7 @@
             width = 940;
           };
           match = {
-            app_id = "^dev.noctalia.UmbrielShortcuts$";
+            app_id = "^dev\\.noctalia\\.UmbrielShortcuts$";
           };
         }
         {
@@ -174,15 +199,15 @@
         "Mod+Minus" = "window-modify-primary-extent -0.02";
 
         "Mod+M" = {
-          action = "window-toggle-maximize";
-          repeat = false;
-        };
-        "Mod+shift+M" = {
           action = "window-toggle-maximize-to-edges";
           repeat = false;
         };
-        "Mod+ctrl+M" = {
+        "Mod+shift+M" = {
           action = "window-toggle-fullscreen";
+          repeat = false;
+        };
+        "Mod+ctrl+M" = {
+          action = "window-toggle-windowed-fullscreen";
           repeat = false;
         };
 
