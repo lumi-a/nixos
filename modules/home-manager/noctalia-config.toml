@@ -157,7 +157,6 @@ corner_radius_scale = 0.5000000074505806
 font_family = "FiraGO"
 niri_overview_close_on_launch_enabled = true
 niri_overview_type_to_launch_enabled = true
-password_style = "random"
 polkit_agent = true
 screen_time_enabled = true
 
