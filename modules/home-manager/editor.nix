@@ -26,5 +26,24 @@
     # Remember to first set the following option to `true` before trying to edit settings in zed
     mutableUserKeymaps = false;
     userKeymaps = import ./zed/keymap.nix;
+
+  };
+  xdg.dataFile."zed/extensions/installed/jjdescription".source = pkgs.linkFarm "zed-jjdescription" {
+    "extension.toml" = pkgs.writeText "extension.toml" ''
+      id = "jjdescription"
+      name = "jj description"
+      version = "0.0.1"
+      schema_version = 1
+    '';
+    "languages/jjdescription/config.toml" = pkgs.writeText "config.toml" ''
+      name = "JJ Description"
+      grammar = "diff"
+      path_suffixes = ["jjdescription"]
+      line_comments = ["JJ: "]
+    '';
+    "languages/jjdescription/highlights.scm" = pkgs.writeText "highlights.scm" ''
+      ((context) @comment.jj
+        (#match? @comment.jj "^JJ:"))
+    '';
   };
 }

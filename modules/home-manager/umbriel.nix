@@ -104,7 +104,7 @@
             height = 0.5;
           };
           blur = false;
-          opacity = 0.667;
+          opacity = 0.875;
           default_position = {
             x = 0;
             y = 0;
