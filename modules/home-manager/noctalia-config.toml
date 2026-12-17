@@ -148,6 +148,21 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-00000000000000
 enabled = true
 temperature_night = 2000
 
+[notification]
+background_opacity = 0.4999999888241291
+filter_order = [ "filter" ]
+layer = "overlay"
+
+    [notification.filter.filter]
+    allow_permanent = true
+    bypass_dnd = false
+    enabled = true
+    match_content = ".*"
+    override_duration = 0
+    play_sound = true
+    save_history = true
+    show_toast = true
+
 [plugins]
 enabled = [ "noctalia/screen_recorder" ]
 
@@ -157,6 +172,7 @@ corner_radius_scale = 0.5000000074505806
 font_family = "FiraGO"
 niri_overview_close_on_launch_enabled = true
 niri_overview_type_to_launch_enabled = true
+password_style = "random"
 polkit_agent = true
 screen_time_enabled = true
 
