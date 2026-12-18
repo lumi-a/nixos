@@ -107,6 +107,9 @@ in
             "${config.home.homeDirectory}/.local/share/PrismLauncher" = {
               color = "blue";
             };
+            "${config.home.homeDirectory}" = {
+              color = "magenta";
+            };
           };
           show_indicators_button = true;
           tab_close_button_position = "right";
