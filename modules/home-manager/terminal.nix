@@ -104,9 +104,6 @@ in
             "/etc/nixos" = {
               color = "red";
             };
-            "${config.home.homeDirectory}/.local/share/PrismLauncher" = {
-              color = "blue";
-            };
             "${config.home.homeDirectory}" = {
               color = "magenta";
             };

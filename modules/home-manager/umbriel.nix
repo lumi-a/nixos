@@ -165,14 +165,14 @@
       ];
 
       keybinds = {
-        "Mod+down" = "window-focus-down";
+        "Mod+down" = "window-focus-or-workspace-down";
         "Mod+left" = "window-focus-left";
         "Mod+right" = "window-focus-right";
-        "Mod+up" = "window-focus-up";
-        "Mod+Shift+down" = "window-move-down";
+        "Mod+up" = "window-focus-or-workspace-up";
+        "Mod+Shift+down" = "window-move-or-workspace-down";
         "Mod+Shift+left" = "column-move-left";
         "Mod+Shift+right" = "column-move-right";
-        "Mod+Shift+up" = "window-move-up";
+        "Mod+Shift+up" = "window-move-or-workspace-up";
         "Mod+Home" = "column-focus-first";
         "Mod+End" = "column-focus-last";
         "Mod+Shift+Home" = "column-move-to-first";
